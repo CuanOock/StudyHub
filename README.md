@@ -10,8 +10,7 @@ StudyHub uses a local Room database alongside a remote ASP.NET Core REST API. Th
 
 The Android application integrates Firebase Authentication for user authentication and Firebase Cloud Messaging (FCM) for push notifications.
 
-### video demo link
-https://youtu.be/17xJt53_xsI?si=-sHMdfFp_eNpmN0j
+
 
 ## 2. Application Features
 
@@ -470,14 +469,6 @@ All screenshots are stored in `docs/screenshots/` within the project repository.
 ![StudyHub push notification example](docs/screenshots/notif.png)
 
 
-## 11. Demonstration Video
-
-A demonstration video should showcase the main StudyHub features and demonstrate the application in use.
-
-**Video link:** [[Insert final demonstration video URL](https://youtu.be/17xJt53_xsI?si=-sHMdfFp_eNpmN0j)]
-
-The demonstration should cover authentication, academic task management, scheduling, notes, study sessions, study spot discovery, settings and notification functionality.
-
 ## 12. Release Notes
 
 The project's development history and version changes are documented separately.
@@ -638,4 +629,3 @@ GeeksforGeeks. (2021b). Overview of Navigation in Android Architecture Component
 **Backend:** ASP.NET Core REST API  
 **API Hosting:** Render  
 **Authentication and Notifications:** Firebase  
-**Repository:** [StudyHub GitHub Repository](https://github.com/EMGPRS/prog7314-2026-poe-final-tameezlambat)
