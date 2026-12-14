@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/nav_graph"
+    app:startDestination="@id/homeScreen">
+
+    <fragment
+        android:id="@+id/homeScreen"
+        android:name="com.example.studyhub.HomeScreen"
+        android:label="Home"
+        tools:layout="@layout/activity_home_screen">
+        <action
+            android:id="@+id/action_home_to_study_spots"
+            app:destination="@id/studySpotsScreen" />
+        <action
+            android:id="@+id/action_home_to_my_notes"
+            app:destination="@id/myNotesScreen" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/taskListScreen"
+        android:name="com.example.studyhub.ui.tasks.TaskListFragment"
+        android:label="Task List"
+        tools:layout="@layout/fragment_task_list" />
+
+    <fragment
+        android:id="@+id/scheduleScreen"
+        android:name="com.example.studyhub.ui.schedule.ScheduleScreen"
+        android:label="Schedule"
+        tools:layout="@layout/activity_schedule_screen" />
+
+    <fragment
+        android:id="@+id/addScreen"
+        android:name="com.example.studyhub.AddScreen"
+        android:label="Add"
+        tools:layout="@layout/activity_add_screen" />
+
+    <fragment
+        android:id="@+id/profileScreen"
+        android:name="com.example.studyhub.ProfileScreen"
+        android:label="Profile"
+        tools:layout="@layout/activity_profile_screen">
+
+        <action
+            android:id="@+id/action_profile_to_settings"
+            app:destination="@id/settingsScreen" />
+
+    </fragment>
+
+    <fragment
+        android:id="@+id/studySpotsScreen"
+        android:name="com.example.studyhub.StudySpotsScreen"
+        android:label="Study Spots"
+        tools:layout="@layout/activity_study_spots_screen" />
+
+    <fragment
+        android:id="@+id/myNotesScreen"
+        android:name="com.example.studyhub.ui.notes.MyNotesScreen"
+        android:label="My Notes"
+        tools:layout="@layout/activity_my_notes_screen" />
+
+    <fragment
+        android:id="@+id/settingsScreen"
+        android:name="com.example.studyhub.SettingsScreen"
+        android:label="Settings"
+        tools:layout="@layout/activity_settings_screen" />
+
+</navigation>

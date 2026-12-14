@@ -1,0 +1,47 @@
+{
+  "project_info": {
+    "project_number": "947159363142",
+    "project_id": "studyhub-f4294",
+    "storage_bucket": "studyhub-f4294.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:947159363142:android:350c5c1a3f325ec2dc2447",
+        "android_client_info": {
+          "package_name": "com.emeris.studyhub"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "947159363142-661vm1oj0i5rd28q82lq04tlbfs6r109.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.emeris.studyhub",
+            "certificate_hash": "eea1fe26058f08d7e445ba5fb5d7ac42b9629ea0"
+          }
+        },
+        {
+          "client_id": "947159363142-6t151jq2hjnqsps77dqs1c1a20ffibn8.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAWsfbUSO2iqIFiimuLKiWUp9XahMQMCCM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "947159363142-6t151jq2hjnqsps77dqs1c1a20ffibn8.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

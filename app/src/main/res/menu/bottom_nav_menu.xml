@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:id="@+id/taskListScreen"
+        android:icon="@android:drawable/ic_menu_sort_by_size"
+        android:title="@string/nav_tasks" />
+    <item
+        android:id="@+id/scheduleScreen"
+        android:icon="@android:drawable/ic_menu_my_calendar"
+        android:title="@string/nav_schedule" />
+    <item
+        android:id="@+id/homeScreen"
+        android:icon="@drawable/ic_home"
+        android:title="@string/nav_home" />
+    <item
+        android:id="@+id/addScreen"
+        android:icon="@android:drawable/ic_input_add"
+        android:title="@string/add" />
+    <item
+        android:id="@+id/profileScreen"
+        android:icon="@drawable/ic_profile"
+        android:title="@string/nav_profile" />
+</menu>
