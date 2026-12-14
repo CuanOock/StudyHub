@@ -1,22 +1,120 @@
-*.iml
-.gradle
-/local.properties
-/.idea/caches
-/.idea/libraries
-/.idea/modules.xml
-/.idea/workspace.xml
-/.idea/navEditor.xml
-/.idea/assetWizardSettings.xml
+﻿# =========================
+# Visual Studio
+# =========================
+
+.vs/
+.vscode/
+
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# =========================
+# Build output
+# =========================
+
+[Bb]in/
+[Oo]bj/
+
+# =========================
+# NuGet
+# =========================
+
+packages/
+*.nupkg
+*.snupkg
+
+# =========================
+# ASP.NET / .NET
+# =========================
+
+*.dll
+*.pdb
+*.cache
+
+# =========================
+# Logs
+# =========================
+
+*.log
+logs/
+Log/
+Logs/
+
+# =========================
+# Test results
+# =========================
+
+TestResults/
+*.trx
+
+# =========================
+# OS files
+# =========================
+
 .DS_Store
-/build
-/captures
-.externalNativeBuild
-.cxx
+Thumbs.db
+desktop.ini
+
+# =========================
+# User-specific configuration
+# =========================
+
+appsettings.json
+appsettings.*.json
+
+
+# Keep example configuration files
+!appsettings.example.json
+
+# =========================
+# Environment / secrets
+# =========================
+
+.env
+.env.*
+!.env.example
+
+# =========================
+# Certificates / keys
+# =========================
+
+*.pfx
+*.p12
+*.pem
+*.key
+*.crt
+
+# =========================
+# Entity Framework
+# =========================
+
+*.db
+*.db-shm
+*.db-wal
+
+# =========================
+# Rider / JetBrains
+# =========================
+
+.idea/
+*.sln.iml
+# Firebase credentials
+Firebase/service-account.json
+
+# Android / Gradle
+*.iml
+.gradle/
 local.properties
-# Release APKs and build outputs
+**/build/
+captures/
+.externalNativeBuild/
+.cxx/
+# Android release artifacts
 app/release/
 app/build/
 
-# Signing credentials
+# Android signing credentials
 *.jks
 *.keystore
